@@ -1,21 +1,32 @@
-# Cap Table and Exit Waterfall Tool (archived)
+# Cap Table and Exit Waterfall Tool
 
-This repository is archived. It holds the January 2019 versions of three spreadsheets I built under the Foresight name, before Foresight became Hemrock. I don't update them here anymore.
+The Cap Table and Exit Waterfall Tool is a spreadsheet for Excel and Google Sheets. You build a cap table through as many rounds as you need (equity, pre-money and post-money SAFEs, convertible notes, options and warrants, anti-dilution) and then see who gets paid at exit, with liquidation preferences, participation, caps, seniority and unconverted convertibles. I built it as a working template and as a teaching tool, so every cell is open and every formula is documented, and you or your AI can edit anything.
 
-The current models live at [hemrock.com](https://www.hemrock.com):
+This repository holds a copy of the current workbook. The latest version always lives at [hemrock.com/cap-table](https://www.hemrock.com/cap-table), where you can also copy it straight to Google Sheets. The same model runs in your browser as a [cap table builder](https://www.hemrock.com/cap-table/build) and an [exit waterfall builder](https://www.hemrock.com/waterfall/build).
 
-- **Cap Table and Exit Waterfall:** [hemrock.com/cap-table](https://www.hemrock.com/cap-table). It's a spreadsheet for Excel and Google Sheets, and it also runs in your browser as a [cap table builder](https://www.hemrock.com/cap-table/build) and an [exit waterfall builder](https://www.hemrock.com/waterfall/build).
-- **Venture Valuation Tool:** [hemrock.com/venture-valuation-tool](https://www.hemrock.com/venture-valuation-tool)
-- **How it works:** [how SAFEs and convertible notes convert](https://www.hemrock.com/docs/convertibles) and [how exit waterfalls split proceeds](https://www.hemrock.com/docs/waterfall)
-
-The current spreadsheets are open source under Apache 2.0 and pay what you want. Every cell is open and every formula is documented, so you or your AI can edit them. [hemrock.com/license](https://www.hemrock.com/license) explains the terms.
+I don't take issues or pull requests here anymore. If you have a question or a fix, [get in touch](https://www.hemrock.com/contact).
 
 ## What's in this repository
 
-- `Cap Table and Exit Waterfall by Foresight.xlsx`: cap table through multiple rounds, with option pools, convertible conversions and an exit waterfall
-- `Exit Waterfall Distribution by Foresight.xlsx`: the exit waterfall on its own
-- `Venture Valuation Tool by Foresight.xlsx`: probability-weighted proceeds, IRRs and multiples for an investment
+- `Cap Table and Exit Waterfall Tool, by Hemrock.xlsx`: the current workbook (v3.5.4). It replaces both the 2019 cap table workbook and the separate exit waterfall workbook that used to be here. Earlier versions are still in this repository's history.
+- `Venture Valuation Tool by Foresight.xlsx`: the January 2019 Venture Valuation Tool. The current version is at [hemrock.com/venture-valuation-tool](https://www.hemrock.com/venture-valuation-tool).
 
-These 2019 files stay under the license they shipped with, the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/) in `license.md`. The links inside them to foresight.is now redirect to hemrock.com.
+The sheets you'll use most in the cap table workbook:
 
-Thanks to everyone who starred, forked and sent fixes over the years. If you have a question about the current models, [get in touch](https://www.hemrock.com/contact).
+- `Cap Table`: the main cap table. Add a round by copying a round block to the right.
+- `Cap Table, with Anti Dilution`: the same cap table with full ratchet and weighted average protection, set per investor.
+- `Cap Table, Issuing Equity`, `Issuing Options` and `Converting SAFEs and Notes`: each mechanic on its own, with notes on every line.
+- `Exit Waterfall`: how proceeds split across share classes at exit.
+- `Exit Waterfall, with Convertibles`: the waterfall for an exit before SAFEs and notes convert.
+
+Some cap table calculations are circular, so turn on iterative calculation if Excel or Sheets warns about a circular reference.
+
+If you want the reasoning behind the math, I've written up [how SAFEs and convertible notes convert](https://www.hemrock.com/docs/convertibles) and [how exit waterfalls split proceeds](https://www.hemrock.com/docs/waterfall).
+
+## License
+
+The current cap table workbook is open source under the [Apache License 2.0](LICENSE). You can use it, change it, share it and build it into commercial work. [hemrock.com/license](https://www.hemrock.com/license) explains how that works alongside pay what you want.
+
+The 2019 Venture Valuation Tool stays under the license it shipped with, the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](license.md).
+
+Thanks to everyone who starred, forked and sent fixes over the years.
